@@ -1,0 +1,53 @@
+/* ===== GENERAL ===== */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+header{
+    background:#471f1f;
+}
+.navbar{
+    background:#471f1f;
+}
+.logo{
+    height:60px;
+}
+
+/* ===== PAGE HEADER ===== */
+.page-header{
+    margin-top:90px;
+    background:#222;
+    color:white;
+}
+
+/* ===== CARD HOVER ===== */
+.card{
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    font-size: 26px;
+    padding: 14px 16px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: 0.3s;
+}
+.whatsapp-float:hover{
+    transform: scale(1.1);
+}
+
+footer a:hover{
+    color:#ffc107 !important;
+}

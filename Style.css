@@ -1,0 +1,47 @@
+/* ===== GLOBAL ===== */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* ===== NAVBAR ===== */
+header{
+    background:#471f1f;
+}
+
+.navbar{
+    background:#471f1f;
+}
+
+.logo{
+    height:60px;
+    width:auto;
+}
+
+/* ===== HERO SECTION ===== */
+#home{
+    background: url("./malik-shibly-lKbz2ejxYbA-unsplash.jpg") no-repeat center center/cover;
+     min-height:100vh;
+    padding-top:120px;
+}
+
+/* ===== FOOTER ===== */
+footer a:hover{
+    color:#ffc107 !important;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+
+    .logo{
+        height:45px;
+    }
+
+    #home{
+        padding-top:140px;
+    }
+
+}#services .card:hover{
+    transform: translateY(-8px);
+    transition: 0.3s ease;
+}
